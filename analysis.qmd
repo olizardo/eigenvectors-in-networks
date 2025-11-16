@@ -1,0 +1,9 @@
+---
+title: "Eigenvectors in Networks"
+execute: 
+  eval: true
+  echo: false
+  output: true
+  warning: false
+  message: false
+---
